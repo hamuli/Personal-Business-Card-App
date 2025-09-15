@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">StudentManagement</string>
+    <string name ="profil">Personal Business Card App</string>
+    <string name ="name">Glodie HAMULI</string>
+    <string name ="role">Mobil developer</string>
+    <string name="campany">Google</string>
+    <string name="numero">+243 994 028 612</string>
+    <string name="email">glodiehamul@gmail.com</string>
+    <string name="site">www.github.com/glodie hamuli</string>
+    <string name="adress">Stree sake , Goma town , DRCongo</string>
+    <string name="portfolio">Link to my portfolio</string>
+    <string name="More_details">More details</string>
+</resources>
